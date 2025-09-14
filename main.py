@@ -1,5 +1,8 @@
-def main()
+def main():
     print("hello world!")
 
-def new()
+def new():
     print("new")
+
+def new1():
+    print("new1")
